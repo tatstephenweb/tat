@@ -506,20 +506,20 @@
     .tag {
       display: inline-block;
       padding: 5px 10px;
-      background: var(--tag-bg);
-      color: var(--tag-text);
       font-size: 14px;
       font-weight: 300;
       line-height: 1.2;
-      border-radius: 999px;
+      border-radius: 8px;
       white-space: nowrap;
       font-family: 'DM Sans', sans-serif;
       font-family: Inter, "Inter Fallback";
-    margin-top:5px;
-    line-height: 24px;
+      margin-top:5px;
+      line-height: 24px;
+      border: solid 1px #737373;
+      color: #737373;
     }
 
     .dark .tag { 
-      background: var(--dark-tag-bg);
-      color: var(--dark-tag-text);
-   }
+      border: solid 1px #aaaaaa;
+      color: #aaaaaa;
+    }
