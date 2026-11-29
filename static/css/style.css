@@ -530,7 +530,7 @@
   border:solid 1px #aaa;
   border-radius: 10px;
   font-size:15px;
-  padding: 6px 8px;
+  padding: 10px 14px;
 }
 .dark .message-form input, .dark .message-form textarea{{
   border:solid 1px #ddd;
