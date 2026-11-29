@@ -524,15 +524,15 @@
       color: #aaaaaa;
     }
 .message-form textarea{
-  height: 100px
+  height: 150px
 }
 .message-form input, .message-form textarea{
-  border:solid 1px #aaa;
   border-radius: 10px;
   font-size:15px;
-  padding: 10px 14px;
+  padding: 10px 16px;
+  background: #fefefe;
 }
-.dark .message-form input, .dark .message-form textarea{{
-  border:solid 1px #ddd;
+.dark .message-form input, .dark .message-form textarea{
+  background: #010101;
 } 
 
