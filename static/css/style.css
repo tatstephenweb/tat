@@ -530,11 +530,11 @@
   border-radius: 10px;
   font-size:15px;
   padding: 10px 16px;
-  background: #fefefe;
+  background: #fafafa;
   border:solid 1px #eee
 }
 .dark .message-form input, .dark .message-form textarea{
-  background: #030303;
-  border:solid 1px #aaa
+  background: #222;
+  border:solid 1px #111
 } 
 
