@@ -93,14 +93,12 @@ exchanging ideas with like-minded people.
         <form class="message-form max-w-2xl" method="POST" action="{{ url_for('contact') }}">
           <h2 class="font-display text-xl md:text-2xl lg:text-3xl font-600 leading-[1.05] mb-1">Send Message</h2>
           <br>
-          <label class="text-muted">Name</label>
-          <input type="text" name="name" placeholder="fullname" class="text-muted border-b border-white/20 border-black/20"><br>
-
-          <label class="text-muted">email</label>
-          <input type="email" name="email" placeholder="email@gmail.com" class="text-muted border-b border-white/20 border-black/20"><br>
           
-          <label class="text-muted">Message</label>
-          <textarea name="message" placeholder="your message..." class="text-muted border-b border-white/20 border-black/20"></textarea><br>
+          <input type="text" name="name" placeholder="Your name" class="text-muted border-b border-white/20 border-black/20"><br>
+
+          <input type="email" name="email" placeholder="Your email" class="text-muted border-b border-white/20 border-black/20"><br>
+          
+          <textarea name="message" placeholder="Tell me about your project or idea." class="text-muted border-b border-white/20 border-black/20 h-15"></textarea><br>
           
           <button class="btn-primary px-5 py-3 rounded-lg inline-flex items-center gap-2">Send</button>
         </form>
