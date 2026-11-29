@@ -95,7 +95,7 @@ def contact():
             flash("Something went wrong. Please try again later.", "error")
         return redirect(url_for("contact"))
 
-    return render_template("contact.html")
+    return render_template("index.html")
 
 
 @app.route("/Admin-Tat/admin")
