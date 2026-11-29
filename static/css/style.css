@@ -523,10 +523,14 @@
       border: solid 1px #aaaaaa;
       color: #aaaaaa;
     }
+.message-form textarea{
+  height: 100px
+}
 .message-form input, .message-form textarea{
   border:solid 1px #aaa;
   border-radius: 10px;
   font-size:15px;
+  padding: 6px 8px;
 }
 .dark .message-form input, .dark .message-form textarea{{
   border:solid 1px #ddd;
