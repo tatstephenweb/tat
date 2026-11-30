@@ -62,27 +62,56 @@
     </div>
   </section>
 
-  <section class="polaroid-section" id="polaroid">
-    <div class="polaroid-stack">
-      <div class="polaroid back"><div class="fill"></div>
+  <section class="max-w-4xl mx-auto px-6 pt-12 pb-12 flex flex-col md:flex-row gap-10" id="polaroid">
+    <div class="w-full md:w-1/2 lg:w-1/2 rounded-lg overflow-hidden" data-animate>
+      <img src="{{url_for('static', filename='images/gangster-pic.jpeg')}}" alt="Tat Stephen" class="w-full h-full object-cover" />
     </div>
 
-      <figure class="polaroid front">
-        <!-- Flask: src="{{ url_for('static', filename='images/profile.jpg') }}" -->
-        <img src="{{ url_for('static', filename='images/IMG_0249.jpg')}}" alt="Tat Stephen" class="w-full h-full object-cover" />
-        <figcaption></figcaption>
-      </figure>
+    <div class="w-full md:w-1/2 lg:w-1/2">
+      <h2 class="font-display text-2xl md:text-3xl lg:text-4xl font-700 leading-[1.05] mb-5 tracking-tight" data-animate>
+          What I do
+        </h2>
+        <div class="text-muted leading-relaxed mb-8 flex flex-row gap-5" data-animate>
+          <p class="font-display">01</p>
+          <div>
+            <h3 class="font-display text-lg md:text-x1 lg:text-2x1 font-700 leading-[1.05] mb-2 tracking-tight" style="background-color: yellow; color:black; padding:2px 4px">Software Development</h3>
+            <p>
+              Build websites, mobile applications, desktop applications, and other software solutions.
+            </p>
+          </div>
+        </div>
+        
+        <div class="text-muted leading-relaxed mb-8 flex flex-row gap-5" data-animate>
+          <p class="font-display">02</p>
+          <div>
+            <h3 class="font-display text-lg md:text-x1 lg:text-2x1 font-700 leading-[1.05] mb-2 tracking-tight" style="background-color:cadetblue; color:white; padding:2px 4px">Maintenance & Updates</h3>
+            <p>
+              Improve existing applications, fix issues, and introduce new features.
+            </p>
+          </div>
+        </div>
+        
+        <div class="text-muted leading-relaxed mb-8 flex flex-row gap-5" data-animate>
+          <p class="font-display">03</p>
+          <div>
+            <h3 class="font-display text-lg md:text-x1 lg:text-2x1 font-700 leading-[1.05] mb-2 tracking-tight" style="background-color: rgb(79, 11, 79); color:white; padding:2px 4px">System Design</h3>
+            <p>
+             Plan how different components of a software application work together.
+            </p>
+          </div>
+        </div>
+        
     </div>
     
   </section>
 
-<section class="max-w-4xl mx-auto px-6 pt-36 pb-12">
+<section class="max-w-4xl mx-auto px-6 pt-12 pb-12">
     <div class="md:flex-row md:items-start gap-10">
       <!-- Text -->
       <div class="flex-1">
-        <h1 class="font-display text-2xl md:text-3xl lg:text-4xl font-700 leading-[1.05] mb-5 tracking-tight" data-animate>
+        <h2 class="font-display text-2xl md:text-3xl lg:text-4xl font-700 leading-[1.05] mb-5 tracking-tight" data-animate>
           Let's work Together
-        </h1>
+        </h2>
     
         <p class="text-muted leading-relaxed mb-8" data-animate>
           I'm always interested in exploring new opportunities, collaborating, or
